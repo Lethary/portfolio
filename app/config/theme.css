@@ -1,0 +1,34 @@
+/*
+ * Identité visuelle du portfolio.
+ * Modifiez uniquement les valeurs ci-dessous pour changer les couleurs du site.
+ * Les valeurs par défaut utilisent la palette officielle Radix Gold.
+ */
+/* Couleurs du mode clair. */
+:root,
+.light {
+  --portfolio-background: var(--gold-1);
+  --portfolio-foreground: var(--gold-12);
+  --portfolio-muted: var(--gold-10);
+  --portfolio-subtle: var(--gold-11);
+  --portfolio-line: var(--gold-7);
+  --portfolio-accent: var(--gold-10);
+}
+
+/* Couleurs du mode sombre. */
+.dark {
+  --portfolio-background: var(--gold-1);
+  --portfolio-foreground: var(--gold-12);
+  --portfolio-muted: var(--gold-11);
+  --portfolio-subtle: var(--gold-11);
+  --portfolio-line: var(--gold-7);
+  --portfolio-accent: var(--gold-10);
+}
+
+@theme {
+  --color-portfolio-background: var(--portfolio-background);
+  --color-portfolio-foreground: var(--portfolio-foreground);
+  --color-portfolio-muted: var(--portfolio-muted);
+  --color-portfolio-subtle: var(--portfolio-subtle);
+  --color-portfolio-line: var(--portfolio-line);
+  --color-portfolio-accent: var(--portfolio-accent);
+}

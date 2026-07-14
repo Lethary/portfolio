@@ -1,0 +1,40 @@
+@import '@radix-ui/colors/gold.css';
+@import '@radix-ui/colors/gold-dark.css';
+@import '@fontsource/nova-round/400.css';
+@import '@fontsource/noto-sans-siddham/400.css';
+@import '../../config/theme.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-heading: 'Nova Round', sans-serif;
+  --font-body: 'Noto Sans Siddham', sans-serif;
+}
+
+:root {
+  font-family: var(--font-body);
+  background: var(--portfolio-background);
+  color: var(--portfolio-foreground);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}

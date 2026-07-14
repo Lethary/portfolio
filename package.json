@@ -10,6 +10,11 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@fontsource/noto-sans-siddham": "^5.2.6",
+    "@fontsource/nova-round": "^5.2.7",
+    "@mdi/js": "^7.4.47",
+    "@radix-ui/colors": "^3.0.0",
+    "@tailwindcss/vite": "^4.3.2",
     "nuxt": "^4.4.8",
     "vue": "^3.5.38",
     "vue-router": "^5.1.0"
